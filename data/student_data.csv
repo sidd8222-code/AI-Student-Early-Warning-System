@@ -1,0 +1,6 @@
+attendance,study_hours,internal_marks,assignments_completed,discipline_cases,dropout_risk
+85,4,68,90,0,Low
+60,2,45,50,1,High
+75,3,60,70,0,Medium
+40,1,30,20,2,High
+90,5,80,95,0,Low
